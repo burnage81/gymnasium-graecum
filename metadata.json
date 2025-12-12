@@ -1,0 +1,5 @@
+{
+  "name": "Gymnasium Graecum",
+  "description": "Un'applicazione web interattiva per esercitarsi con il greco antico. Offre esercizi generati dall'AI di vario livello (Principiante, Intermedio, Avanzato) e tipologia (Grammatica, Vocabolario, Traduzione), con correzione immediata e spiegazioni grammaticali in italiano.",
+  "requestFramePermissions": []
+}
